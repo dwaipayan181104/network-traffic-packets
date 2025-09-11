@@ -1,18 +1,4 @@
-#!/usr/bin/env python3
-"""
-Network Packet Capture and Analysis Tool
 
-This program captures and analyzes network packets to understand network protocols
-and data flow. It demonstrates how packets are structured and provides insights
-into network communication.
-
-Requirements:
-- scapy: pip install scapy
-- Run with administrator/root privileges for packet capture
-- Optional: colorama for colored output (pip install colorama)
-
-Educational Purpose: Learn network protocols, packet structure, and data flow analysis
-"""
 
 from scapy.all import *
 from scapy.layers.inet import IP, TCP, UDP, ICMP
@@ -400,4 +386,5 @@ Examples:
 
 
 if __name__ == "__main__":
+
     main()
